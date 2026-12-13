@@ -26,3 +26,8 @@ EXPOSE 8001 8502
 
 # 백엔드(FastAPI)와 프론트엔드(Streamlit) 실행
 CMD ["sh", "-c", "python -m uvicorn backend.main:app --host 0.0.0.0 --port 8001 & python -m streamlit run frontend/app.py --server.port 8502 --server.address 0.0.0.0"]
+
+
+
+
+

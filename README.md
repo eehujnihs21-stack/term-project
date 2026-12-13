@@ -16,11 +16,3 @@ term-project/
 ├── Dockerfile
 ├── requirements.txt
 └── README.md
-
-<img width="1919" height="962" alt="api" src="https://github.com/user-attachments/assets/8afaeecf-e639-488a-bee5-54b53118aed1" />
-
-
-
-
-
-

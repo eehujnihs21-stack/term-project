@@ -2,6 +2,31 @@
 
 FastAPI 백엔드와 Streamlit 프론트엔드를 연동한 통합 AI·데이터 분석 프로젝트입니다.
 
+## Docker 이미지 다운로드
+* 파일명: `term-project.tar` (약 1.91GB)
+* 다운로드 링크: `https://drive.google.com/여기에_구글드라이브_공유_링크_붙여넣기`
+* 실행 예시:
+  ```bash
+  docker load -i term-project.tar
+  ```
+
+## 폴더 구조
+
+```text
+term-project/
+├── backend/
+├── frontend/
+├── images/
+│   ├── api.png
+│   ├── image1.png
+│   ├── image2.png
+│   ├── image3.png
+│   └── image4.png
+├── Dockerfile
+├── README.md
+└── requirements.txt
+```
+
 ## 주요 기능 및 실행 화면
 
 ### 1. FastAPI Swagger 문서 (`/docs`)
@@ -23,3 +48,4 @@ FastAPI 백엔드와 Streamlit 프론트엔드를 연동한 통합 AI·데이터
 ### 5. RAG 문서 Q&A
 문서(`.txt`, `.pdf`)를 업로드한 뒤 질문하면 관련 내용을 바탕으로 답변합니다.
 ![RAG 문서 Q&A](./images/image4.png)
+````[cite: 1, 2, 3, 4, 5, 6, 7]
